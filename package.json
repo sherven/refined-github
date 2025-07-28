@@ -31,7 +31,7 @@
 		"storm-textarea": "2.0.1",
 		"tiny-version-compare": "^0.9.0",
 		"turndown": "^4.0.2",
-		"webext-domain-permission-toggle": "0.0.2",
+		"webext-domain-permission-toggle": "0.1.0",
 		"webext-dynamic-content-scripts": "^5.0.1",
 		"webext-options-sync": "^0.15.1",
 		"webextension-polyfill": "^0.2.1"
